@@ -1,0 +1,5 @@
+PySide6>=6.7,<7
+requests>=2.32,<3
+# Xcode 自带 Python 3.9 使用 LibreSSL，urllib3 1.x 可避免启动时的兼容性警告。
+urllib3>=1.26,<2
+openpyxl>=3.1,<4

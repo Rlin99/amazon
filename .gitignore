@@ -1,0 +1,22 @@
+# 本机 Python 环境：不要复制到另一台电脑，也不要提交
+.venv/
+venv/
+env/
+
+# Python 缓存与测试缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyInstaller 产物
+build/
+dist/
+*.spec
+
+# macOS 系统文件
+.DS_Store
+
+# 运行时 Excel 备份（保留 backups 目录本身）
+backups/*.xlsx
+backups/*.xls
+backups/*.xlsm
